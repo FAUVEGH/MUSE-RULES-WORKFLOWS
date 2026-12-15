@@ -14,3 +14,5 @@
 - Purpose wording corrected by Fauve (Dec 15, 2026): a personalized index to use Muse without repeated errors, for effective performance and results.
 
 - Correction by Fauve (Dec 15, 2026): repo contained personal material she did not ask for. Removed the entire 08-PROJECT-CONTEXT folder and stripped biographical, health, family and personal-history content from the profile, working-preferences, pronouns, conscience, money, evidence, alignment and lessons files. Repo now holds Muse rules, instructions and workflows only.
+
+- Scan expanded by Fauve (Dec 15, 2026): twice-daily scan now covers 8 sources (A–H) — corrections-first thread scan, memory/AGENTS/SOUL/TOOLS, custom skills, automations inventory, capability map, approval patterns, approved documents, workspace structure. Added AUTOMATIONS-INVENTORY.md and CAPABILITY-MAP.md.
