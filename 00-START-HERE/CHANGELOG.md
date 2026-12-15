@@ -22,3 +22,5 @@
 - Skill policy upgraded (Dec 15, 2026): midnight scan always implements new skills and upgrades/enhances existing ones — pre-authorised for Muse's own custom skills.
 
 - All four gap skills implemented and installed (Dec 15, 2026): grant writing/fundraising, artwork storefront/print on demand, speaker booking pipeline, benefits/agency paperwork.
+
+- Privacy audit (Dec 15, 2026): automations inventory and capability map rewritten in generic form only — no schedule ids/titles/dates and no connected-service or provider details in this repo; detailed inventories stay in Muse's private system. Both daily scans updated to enforce this.

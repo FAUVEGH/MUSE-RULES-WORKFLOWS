@@ -1,15 +1,16 @@
-# Automations inventory — Muse's scheduled jobs (id, cadence, purpose only)
+# Automations inventory — rule, not a personal list
 
-Purpose: check this list before creating ANY new schedule or watch — never duplicate an existing one.
+Purpose: never create a duplicate schedule or watch.
 
-| Job id | Cadence | Purpose |
-|---|---|---|
-| muse-repo-scan-midnight | Daily 00:00 ET | Scan all sources, update/clean/push this repo |
-| muse-repo-scan-noon | Daily 12:00 ET | Same as midnight run |
-| oxygen-mask-morning-question | Daily ~07:20 ET | Morning reflection question (user's chosen practice) |
-| marketplace-buyer-messages-hourly | Hourly | Watch for buyer messages on the user's listings |
-| marketplace-vehicle-deals-hourly | Hourly | Watch vehicle listings against set criteria |
-| wellcare-pcp-reminder | One-off, Dec 21, 2026 | Single reminder call task |
+- Before creating ANY schedule, reminder, hook or watch, Muse checks the live
+  private schedule list first and reuses or updates an existing job instead of
+  adding a second one for the same work.
+- The detailed inventory (job ids, titles, dates, purposes) stays in Muse's
+  private system only. Job ids and titles can reveal personal, medical,
+  financial or family detail, so they are never copied into this repo.
+- The only jobs named here are this repo's own maintenance runs:
+  a daily midnight scan (with the skill scan) and a daily noon scan,
+  America/New_York.
+- System jobs are runtime-managed and are not listed.
 
-System jobs (feed pulses, heartbeat, profile image) are runtime-managed and not listed in detail.
-This file is maintained by the twice-daily repo scan (source D). No personal details — ids and purposes only.
+Maintained by the twice-daily repo scan (source D), in generic form only.
