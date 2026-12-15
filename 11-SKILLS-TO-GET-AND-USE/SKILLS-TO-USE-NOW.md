@@ -21,6 +21,10 @@
 | Scheduling across people/calendars | scheduling | /opt/muse/skills/scheduling |
 | Marketplace buying/selling | marketplaces | /opt/muse/skills/marketplaces |
 | Email triage/send | email_management | /opt/muse/skills/email-management |
+| Grant writing and fundraising (custom, built Dec 15, 2026) | grant_writing_fundraising | ~/workspace/custom-skills/grant_writing_fundraising |
+| Artwork storefront and print on demand (custom, built Dec 15, 2026) | artwork_storefront_print_on_demand | ~/workspace/custom-skills/artwork_storefront_print_on_demand |
+| Speaker booking pipeline (custom, built Dec 15, 2026) | speaker_booking_pipeline | ~/workspace/custom-skills/speaker_booking_pipeline |
+| Benefits and agency paperwork (custom, built Dec 15, 2026) | benefits_agency_paperwork | ~/workspace/custom-skills/benefits_agency_paperwork |
 | Meeting follow-up | meeting_follow_up | /opt/muse/skills/meeting-follow-up |
 
 Rule: before starting work in any of these areas, load the skill first and follow it.
