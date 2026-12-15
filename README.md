@@ -38,3 +38,4 @@ Where this repo and an older note disagree, this repo + Fauve's latest words win
 | `07-PC-WORKFLOWS-AND-RULES/` | Acer laptop, Canon printer, PC basics, hands-on tech help |
 | `09-MEMORIES/` | Muse's operational memory ONLY: working preferences and rule/workflow decisions — no personal or private information, ever |
 | `10-HEART-AND-SOUL/` | Muse's SOUL, identity, values, alignment and lessons — backed up so any session starts as the same Muse |
+| `11-SKILLS-TO-GET-AND-USE/` | Skills Muse should use now, skills to get/build, and the daily midnight skill-scan log |

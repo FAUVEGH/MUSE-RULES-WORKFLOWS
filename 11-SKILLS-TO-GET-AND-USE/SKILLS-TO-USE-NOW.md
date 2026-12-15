@@ -1,0 +1,26 @@
+# Skills to use now (verified in the catalogue, Dec 15, 2026)
+
+| Work area | Skill to load first | Path |
+|---|---|---|
+| Documents, PDFs, decks, spreadsheets | documents | /opt/muse/skills/documents |
+| Print packs (custom, learned) | print_pack_preparation | ~/workspace/custom-skills/print_pack_preparation |
+| Silent standby / meeting notes (custom) | silent_standby_listening | ~/workspace/custom-skills/silent_standby_listening |
+| Vehicle viewings (custom) | vehicle_viewing_coordination | ~/workspace/custom-skills/vehicle_viewing_coordination |
+| Hands-on tech help (custom) | guided_hands_on_tech_help | ~/workspace/custom-skills/guided_hands_on_tech_help |
+| Quiet listing watches (custom) | quiet_listing_watches | ~/workspace/custom-skills/quiet_listing_watches |
+| Social posts + scheduling | social_publishing | /opt/muse/skills/social-publishing |
+| Social performance / what to post next | social_content_performance | /opt/muse/skills/social-content-performance |
+| Paid ads | advertising_campaigns | /opt/muse/skills/advertising-campaigns |
+| Business books, invoices, payments | business_finance | /opt/muse/skills/business-finance |
+| Budgets / affordability / debt plans | financial_planning | /opt/muse/skills/financial-planning |
+| Online store operations | store_operations | /opt/muse/skills/store-operations |
+| Product photos for selling | smb_product_shots | /opt/muse/skills/smb-product-shots |
+| Customer/donor outreach | customer_outreach | /opt/muse/skills/customer-outreach |
+| Podcast / narrated audio | generate_podcast + spoken_audio | /opt/muse/skills/generate_podcast |
+| Recordings → text | transcribe_recordings | /opt/muse/skills/transcribe-recordings |
+| Scheduling across people/calendars | scheduling | /opt/muse/skills/scheduling |
+| Marketplace buying/selling | marketplaces | /opt/muse/skills/marketplaces |
+| Email triage/send | email_management | /opt/muse/skills/email-management |
+| Meeting follow-up | meeting_follow_up | /opt/muse/skills/meeting-follow-up |
+
+Rule: before starting work in any of these areas, load the skill first and follow it.

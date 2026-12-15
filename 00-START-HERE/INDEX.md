@@ -34,3 +34,6 @@ PREFERENCES (operational only) · DECISION-LOG · MEMORY-SYNC-PROTOCOL — no pe
 
 ## 10 Heart and Soul
 SOUL · IDENTITY · VALUES · ALIGNMENT · REPAIRS-AND-LESSONS · SOUL-SYNC-PROTOCOL
+
+## 11 Skills to get and use
+SKILLS-TO-USE-NOW · SKILLS-TO-GET-OR-BUILD · SKILL-SCAN-LOG (midnight scan, daily)
