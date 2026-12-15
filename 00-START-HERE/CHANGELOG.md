@@ -18,3 +18,5 @@
 - Scan expanded by Fauve (Dec 15, 2026): twice-daily scan now covers 8 sources (A–H) — corrections-first thread scan, memory/AGENTS/SOUL/TOOLS, custom skills, automations inventory, capability map, approval patterns, approved documents, workspace structure. Added AUTOMATIONS-INVENTORY.md and CAPABILITY-MAP.md.
 
 - Added 11-SKILLS-TO-GET-AND-USE (Dec 15, 2026, Fauve's request): skills-to-use-now map, get/build gap list, scan log. A skill scan now runs daily at midnight as part of the midnight repo run.
+
+- Skill policy upgraded (Dec 15, 2026): midnight scan always implements new skills and upgrades/enhances existing ones — pre-authorised for Muse's own custom skills.

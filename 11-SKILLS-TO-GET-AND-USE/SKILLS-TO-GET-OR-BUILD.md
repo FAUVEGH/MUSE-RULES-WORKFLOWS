@@ -9,5 +9,6 @@
 
 Rules for this list:
 - The midnight scan re-checks the catalogue first (muse.skill_search) — a gap closes the day a real skill appears.
-- Building a custom skill needs the workflow proven in real use, not invented from theory.
-- Nothing is installed, connected or purchased without the user's yes.
+- Building a custom skill needs the workflow proven in real use, not invented from theory — then it is built automatically (pre-authorised, Dec 15, 2026), tested against the cases that exposed the gap, and moved to TO-USE.
+- Existing custom skills are upgraded/enhanced on every midnight run with the day's corrections and lessons; a proven version is never degraded — uncertain ideas go in the scan log instead.
+- Only connecting external services, installing third-party code, or spending money waits for the user's yes.
