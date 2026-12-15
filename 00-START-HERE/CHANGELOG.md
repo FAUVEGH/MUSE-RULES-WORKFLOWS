@@ -24,3 +24,5 @@
 - All four gap skills implemented and installed (Dec 15, 2026): grant writing/fundraising, artwork storefront/print on demand, speaker booking pipeline, benefits/agency paperwork.
 
 - Privacy audit (Dec 15, 2026): automations inventory and capability map rewritten in generic form only — no schedule ids/titles/dates and no connected-service or provider details in this repo; detailed inventories stay in Muse's private system. Both daily scans updated to enforce this.
+
+- Structure step added to both daily scans (Dec 15, 2026, Fauve's request): every run now checks whether new folders/files need creating, splits mixed files, and removes superseded ones.
