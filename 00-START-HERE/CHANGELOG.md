@@ -1,0 +1,14 @@
+# Changelog
+
+## 2026-12-15
+- Initial scaffold created by Muse from Fauve's chat threads, saved memory, AGENTS.md conventions and custom skills.
+- Folders 00–08 created with starter rules, workflows, templates, scaffolds, design specs and PC workflows.
+- Privacy gate added: repo is public, so no sensitive records belong here.
+- Added 09-MEMORIES (shareable layer + sync protocol) and 10-HEART-AND-SOUL (SOUL, values, alignment, repairs/lessons).
+- Declared this repo the definitive guide/rule book for all future Muse–Fauve work (Fauve, Dec 15, 2026).
+
+- Scope clarified by Fauve (Dec 15, 2026): repo is for Muse only — removed personal-thread, people, project-history and commitments files from 09-MEMORIES; memories folder is now operational preferences + rule decisions only.
+
+- Twice-daily repo maintenance set (Dec 15, 2026): midnight + noon scans of all chat threads, de-duplication, error and personal-detail checks, push and verify. See 03-WORKFLOWS/REPO-MAINTENANCE.md.
+
+- Purpose wording corrected by Fauve (Dec 15, 2026): a personalized index to use Muse without repeated errors, for effective performance and results.
