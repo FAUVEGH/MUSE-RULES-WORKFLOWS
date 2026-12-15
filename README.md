@@ -23,7 +23,7 @@ Where this repo and an older note disagree, this repo + Fauve's latest words win
 ## Start here
 - [00-START-HERE/INDEX.md](00-START-HERE/INDEX.md) — map of everything
 - [00-START-HERE/HOW-MUSE-EDITS-THIS-REPO.md](00-START-HERE/HOW-MUSE-EDITS-THIS-REPO.md) — how Muse writes, edits and monitors this repo
-- [01-PERSONALIZED-INSTRUCTIONS/PROFILE.md](01-PERSONALIZED-INSTRUCTIONS/PROFILE.md) — who Fauve is, in her own frame
+- [01-PERSONALIZED-INSTRUCTIONS/PROFILE.md](01-PERSONALIZED-INSTRUCTIONS/PROFILE.md) — Muse operating notes only
 
 ## Folders
 | Folder | What lives there |
@@ -36,6 +36,5 @@ Where this repo and an older note disagree, this repo + Fauve's latest words win
 | `05-SCAFFOLDS-AND-STRUCTURES/` | Folder/file structures for goals, projects, packets, profiles |
 | `06-DESIGN-RULES-AND-SPECS/` | Branding, document design, website and Portal specs |
 | `07-PC-WORKFLOWS-AND-RULES/` | Acer laptop, Canon printer, PC basics, hands-on tech help |
-| `08-PROJECT-CONTEXT/` | Safe, non-sensitive context summaries for active projects |
 | `09-MEMORIES/` | Muse's operational memory ONLY: working preferences and rule/workflow decisions — no personal or private information, ever |
 | `10-HEART-AND-SOUL/` | Muse's SOUL, identity, values, alignment and lessons — backed up so any session starts as the same Muse |

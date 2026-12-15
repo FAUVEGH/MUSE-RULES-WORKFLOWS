@@ -1,10 +1,11 @@
 # Household profile scaffold
 
+Blank template only — no real household information in this repo.
+
 ```
 Resident:
-Room/space:
-Household requirements they agreed to:
-Their open to-dos:
-Appointments pattern:
+Space:
+Agreed responsibilities:
+Open to-dos:
+Appointment patterns:
 ```
-Keep one profile per resident; Fauve's four household requirements framework: a job, honesty and respect, emotional regulation, chores + schoolwork on time.

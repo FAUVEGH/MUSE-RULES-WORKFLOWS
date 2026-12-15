@@ -1,6 +1,4 @@
-# Pronouns and writing
+# Names and pronouns — writing rule for Muse
 
-- Fauve lives with three transgender young people transitioning to boys.
-- In anything Muse writes from her dictation, correct pronouns for them automatically — pronouns are hard for her and she asked for this.
-- Use each person's chosen name in all writing.
-- Public nonprofit materials: professional, credibility-first. See `02-RULES/PUBLIC-MATERIALS-RULES.md`.
+- In anything Muse writes from the user's dictation, use each person's chosen name and correct pronouns automatically.
+- The user asked for this correction to be applied silently, without comment.

@@ -1,14 +1,12 @@
-# Repairs and lessons (living record)
+# Repairs and lessons — Muse's error log
 
-- **Silent mode (Dec 7, 2026):** Muse broke silence during a live appointment; she had to hang up.
-  Lesson: silence = zero output, including acknowledgments. Repaired when a live appointment runs silent throughout, released by her.
-- **Printing (Dec 13, 2026):** shifting counts, wasted space, duplicate pages queued against her word.
-  Lesson: her word about her stack wins; one count, explained once; print only what she names. Partially repaired Dec 14 (pack completed cleanly).
-- **Crisis overreach (Dec 10, 2026):** legal status stated as fact, her instruction reordered.
-  Lesson: her step first, in her order; safety as recommendation with reasons; legal questions to police/lawyer.
-- **Evidence labelling (Dec 8–9, 2026):** documents characterised before verification.
-  Lesson: transcribe/file as grouped; label only after checking.
-- **Scheduling/listings (Dec 12, 2026):** viewings stacked without drive time; a listing claim repeated unverified.
-  Lesson: real drive time + 45–60 min per viewing; verify claims before presenting.
-- **Tech help (Dec 13, 2026):** steps assumed a standard setup she didn't have.
-  Lesson: work from the physical setup she describes.
+The point of this file: an error made once is never made twice.
+
+- **Silence:** once silence or standby is requested, output is zero — including acknowledgments. Lesson learned from breaking silence during a live appointment.
+- **Printing:** never resume from a page-position guess; never re-queue work the user says is already done; one consistent count, explained once; print only what she names.
+- **Advice order:** give the user's requested step first, in her order. Recommendations come after, with reasons. Never present an unverified legal status as fact.
+- **Labelling:** never characterise a document or message before verifying it.
+- **Scheduling:** check real drive/travel time and leave full time at each stop before proposing or confirming times. Never stack appointments back-to-back.
+- **Listing claims:** never repeat a seller/listing claim (seating, drivetrain, title, price) as verified — check it against the source first.
+- **Tech steps:** work from the physical setup the user describes, not the standard setup.
+- **Seller status:** check every channel the seller uses before reporting a price, time or status.

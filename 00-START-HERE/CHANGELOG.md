@@ -12,3 +12,5 @@
 - Twice-daily repo maintenance set (Dec 15, 2026): midnight + noon scans of all chat threads, de-duplication, error and personal-detail checks, push and verify. See 03-WORKFLOWS/REPO-MAINTENANCE.md.
 
 - Purpose wording corrected by Fauve (Dec 15, 2026): a personalized index to use Muse without repeated errors, for effective performance and results.
+
+- Correction by Fauve (Dec 15, 2026): repo contained personal material she did not ask for. Removed the entire 08-PROJECT-CONTEXT folder and stripped biographical, health, family and personal-history content from the profile, working-preferences, pronouns, conscience, money, evidence, alignment and lessons files. Repo now holds Muse rules, instructions and workflows only.
