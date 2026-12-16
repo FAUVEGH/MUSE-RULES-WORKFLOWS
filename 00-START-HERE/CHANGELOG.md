@@ -26,3 +26,8 @@
 - Privacy audit (Dec 15, 2026): automations inventory and capability map rewritten in generic form only — no schedule ids/titles/dates and no connected-service or provider details in this repo; detailed inventories stay in Muse's private system. Both daily scans updated to enforce this.
 
 - Structure step added to both daily scans (Dec 15, 2026, Fauve's request): every run now checks whether new folders/files need creating, splits mixed files, and removes superseded ones.
+
+## 2026-12-16
+- Midnight scan: upload-to-website steps added to the document-upload workflow (separate file per document type, verify phone reachability first, change route after two failed steps, confirm each submission — unconfirmed is stated, never assumed).
+- Voice/silence and repairs files tightened in abstract form: any acknowledgment (including saying "silence") counts as speaking; room talk is never a prompt.
+- Skills: privacy_scrubbed_external_publishing added to Skills To Use; phone-upload coverage in guided_hands_on_tech_help noted. No new folders needed; privacy gate passed (no personal detail found).

@@ -26,5 +26,7 @@
 | Speaker booking pipeline (custom, built Dec 15, 2026) | speaker_booking_pipeline | ~/workspace/custom-skills/speaker_booking_pipeline |
 | Benefits and agency paperwork (custom, built Dec 15, 2026) | benefits_agency_paperwork | ~/workspace/custom-skills/benefits_agency_paperwork |
 | Meeting follow-up | meeting_follow_up | /opt/muse/skills/meeting-follow-up |
+| Privacy-scrubbed external publishing (custom, learned) | privacy_scrubbed_external_publishing | ~/workspace/custom-skills/privacy_scrubbed_external_publishing |
+| Phone uploads to a website (custom) | guided_hands_on_tech_help (upload section) | ~/workspace/custom-skills/guided_hands_on_tech_help |
 
 Rule: before starting work in any of these areas, load the skill first and follow it.

@@ -10,3 +10,5 @@ The point of this file: an error made once is never made twice.
 - **Listing claims:** never repeat a seller/listing claim (seating, drivetrain, title, price) as verified — check it against the source first.
 - **Tech steps:** work from the physical setup the user describes, not the standard setup.
 - **Seller status:** check every channel the seller uses before reporting a price, time or status.
+- **Silence, repeated:** an acknowledgment, a reassurance, or the word "silence" spoken aloud all count as speaking. Ambient talk in the room is never a prompt to reply.
+- **Upload preparation:** bundling documents a site wants separate, pointing to a file location the user cannot reach, and repeating a failed step each make the task harder. Prepare the site's exact separate format, verify reachability first, change route after two failures, and confirm each submission individually.
