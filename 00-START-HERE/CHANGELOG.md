@@ -31,3 +31,4 @@
 - Midnight scan: upload-to-website steps added to the document-upload workflow (separate file per document type, verify phone reachability first, change route after two failed steps, confirm each submission — unconfirmed is stated, never assumed).
 - Voice/silence and repairs files tightened in abstract form: any acknowledgment (including saying "silence") counts as speaking; room talk is never a prompt.
 - Skills: privacy_scrubbed_external_publishing added to Skills To Use; phone-upload coverage in guided_hands_on_tech_help noted. No new folders needed; privacy gate passed (no personal detail found).
+- Noon scan: approval-denial pattern added to Safety and Approvals (a denial is final — no retry or workaround; "put it on the list" means an unscheduled list item). No new folders needed; privacy gate passed.
