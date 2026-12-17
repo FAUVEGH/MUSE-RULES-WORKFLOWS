@@ -30,3 +30,4 @@
 | Phone uploads to a website (custom) | guided_hands_on_tech_help (upload section) | ~/workspace/custom-skills/guided_hands_on_tech_help |
 
 Rule: before starting work in any of these areas, load the skill first and follow it.
+| Vendor call coordination (custom, built Dec 16, 2026) | vendor_call_coordination | ~/workspace/custom-skills/vendor_call_coordination |

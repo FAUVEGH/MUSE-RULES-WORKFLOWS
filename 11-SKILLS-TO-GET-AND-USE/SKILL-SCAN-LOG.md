@@ -15,3 +15,8 @@
 - New catalogue-verified custom skill added to TO-USE: privacy_scrubbed_external_publishing.
 - silent_standby_listening re-verified against the day's corrections: zero output after stop (including any acknowledgment), ambient room talk never answered. Repo voice/silence and repairs files tightened to match; no skill step degraded or removed.
 - No remaining genuine gaps; SKILLS-TO-GET-OR-BUILD unchanged.
+
+## 2026-12-17 (midnight scan)
+- New skill implemented Dec 16, 2026 from that day's parallel vendor-calling work and verified in the catalogue: vendor_call_coordination — split the call list with the user before dialing (closest first, numbers beside names), one script and a settled booking rule for every vendor, report each call once, keep one live shortlist, cancel unused bookings once one is picked. Added to SKILLS-TO-USE-NOW.md and mirrored as 03-WORKFLOWS/VENDOR-CALL-COORDINATION.md.
+- Enhanced Dec 16, 2026: quiet_listing_watches — the goal-still-open check now applies before every run and again at delivery, the watch is closed out in the same turn a purchase or booking is recorded, and a still-active schedule is treated as a leftover, not as a wish for more alerts. Abstract lesson added to REPAIRS-AND-LESSONS.md.
+- Re-checked remaining gaps in SKILLS-TO-GET-OR-BUILD.md: none open. No skill degraded; no external service, third-party code or spend proposed.
