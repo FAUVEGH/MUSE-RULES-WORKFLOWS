@@ -37,3 +37,7 @@
 - Midnight scan: new workflow file 03-WORKFLOWS/VENDOR-CALL-COORDINATION.md created (mirrors the vendor_call_coordination skill) and indexed; PHONE-CALL.md cross-references it instead of duplicating it.
 - Repairs/lessons: abstract vendor-calling lesson (state the split first, never double-call, never re-ask a settled booking rule) and listing-watch lesson (goal-met check before run and at delivery; close the watch the same turn the goal is met; silence when nothing qualifies) added.
 - Skills: vendor_call_coordination added to Skills To Use; quiet_listing_watches enhancement logged in SKILL-SCAN-LOG.md. No new folder needed; privacy gate passed.
+
+## 2026-12-18
+- Midnight scan: new workflow file 03-WORKFLOWS/SPEAKER-BOOKING-PIPELINE.md created (mirrors the speaker_booking_pipeline skill) and indexed.
+- Skills: speaker_booking_pipeline enhanced with the Dec 17 TEDx/quest lessons (idea-not-story framing, never-pay rule, free-gig engine, influences-list rule, reshaping uploaded writings); logged in SKILL-SCAN-LOG.md. Privacy gate passed.
