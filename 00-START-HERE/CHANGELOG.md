@@ -41,3 +41,9 @@
 ## 2026-12-18
 - Midnight scan: new workflow file 03-WORKFLOWS/SPEAKER-BOOKING-PIPELINE.md created (mirrors the speaker_booking_pipeline skill) and indexed.
 - Skills: speaker_booking_pipeline enhanced with the Dec 17 TEDx/quest lessons (idea-not-story framing, never-pay rule, free-gig engine, influences-list rule, reshaping uploaded writings); logged in SKILL-SCAN-LOG.md. Privacy gate passed.
+
+## 2026-12-19
+- Midnight scan: new workflow file 03-WORKFLOWS/COURT-FILING-PACKET.md created (mirrors the court_filing_packet_preparation skill) and indexed.
+- Vendor call workflow enhanced to match its skill: contacts-first number lookup, dialable-number check, voicemail instruction in cancellation/reschedule briefs, undocumented-cancellation rule, retry cancellation when the user called herself, promised-callback follow-up.
+- Repairs/lessons: abstract case-routing, fact-asking and voicemail-cancellation lessons added. Skills log updated; privacy gate passed.
+- Noon scan: no new rules, corrections or skills since midnight; privacy gate passed. Retry of the midnight push (same seven files).

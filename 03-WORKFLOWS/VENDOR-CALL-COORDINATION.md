@@ -13,9 +13,15 @@ Purpose: call a list of local vendors for price, availability and bookings, spli
 - Settle the booking rule before dialing. If the user said book any qualifying opening and cancel later, that is the authorization — book inside the call, do not re-ask vendor by vendor.
 - Book only openings inside the days and deadline the user named. A vendor who cannot meet the deadline is a price data point, not a booking.
 - Respect any hourly call cap: spend allowed calls on the closest qualifying vendors first, queue the rest for when the cap lifts under the same authorization, and tell the user the order and restart time once.
+- Search the user's contacts first when they name a person or service they likely saved — including the distinctive words on their own — before giving or dialing a generic web number. If a web answer does not match the place or name the user adds, check contacts instead of offering another generic number.
+- Verify the number is one the phone agent can actually dial before announcing the call. A number from a website call button, screenshot or photo may be a tracking number the agent cannot call — find the direct branch/office number first.
+- Put the voicemail instruction in every cancellation/reschedule call brief: on voicemail, leave name, appointment date/time, the request, preferred new dates and a callback number, and ask for confirmation. Never hang up on voicemail without leaving that message when the system allows one.
 
 ## Report each call once, then close the loop
 - Report each finished call once, in a few lines: vendor, contact name when there is one, fee, opening or booking, whether the requirement is met, what to bring.
 - A call that reached voicemail or no answer is reported as exactly that, with hours and retry time — never presented as a price or an opening.
+- A cancellation or reschedule that reached voicemail with no message left is undocumented, not done. Report it the same day, before any missed-appointment charge deadline, with the exact number and a short script so the user can leave the message themselves or another channel documents it, and set the retry.
+- Cancel a scheduled retry at once when the user reports they already called and left the message themselves; file their account so nobody calls again.
 - Keep one running shortlist of live options, cheapest and earliest first, so the user never rebuilds the comparison from separate reports.
 - Once the user picks one, cancel every other booking made for the same job and confirm each cancellation.
+- A promised callback with no claim or reference number is open, not done: record who promised it and the window given, set a follow-up check for when that window expires, and tell the user the date Muse will chase it.

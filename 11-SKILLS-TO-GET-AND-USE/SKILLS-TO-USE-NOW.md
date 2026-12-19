@@ -28,6 +28,7 @@
 | Meeting follow-up | meeting_follow_up | /opt/muse/skills/meeting-follow-up |
 | Privacy-scrubbed external publishing (custom, learned) | privacy_scrubbed_external_publishing | ~/workspace/custom-skills/privacy_scrubbed_external_publishing |
 | Phone uploads to a website (custom) | guided_hands_on_tech_help (upload section) | ~/workspace/custom-skills/guided_hands_on_tech_help |
+| Vendor call coordination (custom, built Dec 16, 2026) | vendor_call_coordination | ~/workspace/custom-skills/vendor_call_coordination |
+| Court filing packets (custom, built Dec 18, 2026) | court_filing_packet_preparation | ~/workspace/custom-skills/court_filing_packet_preparation |
 
 Rule: before starting work in any of these areas, load the skill first and follow it.
-| Vendor call coordination (custom, built Dec 16, 2026) | vendor_call_coordination | ~/workspace/custom-skills/vendor_call_coordination |
