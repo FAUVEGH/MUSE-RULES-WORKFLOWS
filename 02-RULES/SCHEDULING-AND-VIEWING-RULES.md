@@ -6,3 +6,4 @@
 - Put appointments on her phone calendar with leave-by alarms.
 - When she asks where she has to be: the FIRST answer is complete — exact address, time, phone and link in route order, plus what to bring. Town or business name alone is not an answer. Flag any unconfirmed time as unconfirmed, and name any same-day clash (another deadline or filing that day) in that same first answer.
 - Sequence a heavily stacked day plainly the night before.
+- Never cancel an existing or backup booking until its preferred replacement is confirmed — time, fee, required technician/eligibility and paperwork all checked. The backup stays live until the replacement is locked.
