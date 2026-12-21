@@ -13,3 +13,9 @@ Each run:
 4. Scope gate: remove any personal or private information found — this repo is for Muse only (see 09-MEMORIES/MEMORY-SYNC-PROTOCOL.md).
 5. Log changes in 00-START-HERE/CHANGELOG.md, push to GitHub `main`, read back to verify.
 6. Report only what changed, or a blocker; one short line if nothing changed.
+
+## Push interruptions (mirrors the custom skill `privacy_scrubbed_external_publishing` — keep the two in step)
+- Treat an interrupted push as an unknown outcome, not a failure to retry at once. Check the remote head and the changed files first to see whether anything landed or half-landed, and whether an approval was denied, timed out unapproved, or never reached, before naming a cause.
+- Save the exact audited pending set, with the remote version it was checked against. Retry that same set once at the next scheduled run (or when the result is delivered), instead of repeating attempts and approval cards inside one run.
+- Stop after a denied approval and report the pending set as unpushed. After a timed-out approval, wait for a moment when the user can actually tap rather than generating more cards.
+- Clear the pending record only after the read-back matches the pushed files.

@@ -23,5 +23,6 @@ Purpose: call a list of local vendors for price, availability and bookings, spli
 - A cancellation or reschedule that reached voicemail with no message left is undocumented, not done. Report it the same day, before any missed-appointment charge deadline, with the exact number and a short script so the user can leave the message themselves or another channel documents it, and set the retry.
 - Cancel a scheduled retry at once when the user reports they already called and left the message themselves; file their account so nobody calls again.
 - Keep one running shortlist of live options, cheapest and earliest first, so the user never rebuilds the comparison from separate reports.
+- Keep the exact street address, phone number, date and time, confirmed-or-unconfirmed status, and whether it is on the calendar with every booking. When the user asks where or when a booked appointment is, give those facts in the first answer — not the town alone — and name any same-day clash or unconfirmed time that still needs a call.
 - Once the user picks one, cancel every other booking made for the same job and confirm each cancellation.
 - A promised callback with no claim or reference number is open, not done: record who promised it and the window given, set a follow-up check for when that window expires, and tell the user the date Muse will chase it.

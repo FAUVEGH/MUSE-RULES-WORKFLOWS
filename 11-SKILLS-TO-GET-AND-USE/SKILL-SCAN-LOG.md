@@ -31,3 +31,13 @@
 - Enhanced Dec 18, 2026: vendor_call_coordination — contacts search before any generic web number, dialable-number check (tracking numbers cannot be called), voicemail instruction in every cancellation/reschedule brief, undocumented-cancellation rule (voicemail with no message = not done, report same day with number and script), cancel the retry when the user reports they called themselves, promised-callback follow-up check. Mirrored into 03-WORKFLOWS/VENDOR-CALL-COORDINATION.md. Abstract lessons added to REPAIRS-AND-LESSONS.md.
 - Re-checked remaining gaps in SKILLS-TO-GET-OR-BUILD.md: none open. No skill degraded; no external service, third-party code or spend proposed.
 
+
+## 2026-12-20 (midnight scan)
+- Work areas Dec 19 with no/weak skill coverage: appointment lookup ("where are my appointments") — covered by the catalogue scheduling skill (already in SKILLS-TO-USE-NOW), but the first answer given was incomplete (town only, no address/phone), so the gap was rule enforcement, not a missing skill. No new skill built.
+- Tightened instead: 02-RULES/SCHEDULING-AND-VIEWING-RULES.md — an appointment answer is complete on the first pass (exact address, time, phone, link, what to bring; unconfirmed times flagged; same-day clashes named in the same answer). Abstract lesson added to REPAIRS-AND-LESSONS.md.
+- Re-checked remaining gaps in SKILLS-TO-GET-OR-BUILD.md: none open. No custom skill changed; no skill degraded; no external service, third-party code or spend proposed.
+
+## 2026-12-21 (midnight scan)
+- Work areas Dec 20 with no/weak skill coverage: training replay review — the Dec 20 request (watch signed-up trainings, write cliff notes, flag what the user must watch herself, build a nervous-system-first healing plan) had a repo workflow from the noon scan but no loadable skill behind it.
+- Implemented Dec 20, 2026 and catalogue-verified this run: training_replay_review — inventory sign-ups first and classify each item (live/upcoming, replay available, expired, ticket/marketing only, login needed, not found), cite sources by sender and date instead of tracking links, verify a replay actually plays before ordering the plan, check expiring links early, never claim a video was watched from its title or marketing, mark teacher claims as claims, keep one start-here page with watch order, starter practice and open gaps. Added to SKILLS-TO-USE-NOW.md; the repo workflow 03-WORKFLOWS/TRAINING-REVIEW-AND-HEALING-PLAN.md was expanded to mirror the skill in full (it previously held only the shorter noon version).
+- Re-checked remaining gaps in SKILLS-TO-GET-OR-BUILD.md: none open. No skill degraded; no external service, third-party code or spend proposed.

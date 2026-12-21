@@ -4,5 +4,5 @@
 - Before proposing or confirming any time: check actual drive time (Google Maps) between stops.
 - Leave real time at each stop (~45–60 min to properly test/inspect a vehicle).
 - Put appointments on her phone calendar with leave-by alarms.
-- When she asks where she has to be: list address, time, phone and link in route order.
+- When she asks where she has to be: the FIRST answer is complete — exact address, time, phone and link in route order, plus what to bring. Town or business name alone is not an answer. Flag any unconfirmed time as unconfirmed, and name any same-day clash (another deadline or filing that day) in that same first answer.
 - Sequence a heavily stacked day plainly the night before.
