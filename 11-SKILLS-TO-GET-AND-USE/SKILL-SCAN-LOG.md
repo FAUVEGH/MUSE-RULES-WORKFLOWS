@@ -48,6 +48,13 @@
 - Mirrored this run into 03-WORKFLOWS/VENDOR-CALL-COORDINATION.md, which had drifted: ranking section added, call-list and shortlist ordering now ranked-first, and the close-the-loop rule added.
 - Re-checked remaining gaps in SKILLS-TO-GET-OR-BUILD.md: none open. No skill degraded; no external service, third-party code or spend proposed.
 
+## 2026-12-24 (midnight scan)
+- Work areas Dec 23 (afternoon/evening) with no/weak skill coverage: vital deadlines and unsigned forms slipping without a reminder — a correction pattern, not a missing catalogue skill. Room-talk interjections recurred the same day, inside silent_standby_listening's area.
+- Implemented/verified this run: vital_deadline_reminders (custom, learned) — catalogue-verified, added to SKILLS-TO-USE-NOW.md and mirrored as new repo file 03-WORKFLOWS/VITAL-DEADLINE-REMINDERS.md. TASK-LIST-CARRYOVER.md cross-references it instead of duplicating it.
+- Enhanced Dec 23, 2026 (verified this run): silent_standby_listening — addressee check before every live voice reply (reply only to talk addressed to Muse; third-person talk about Muse is room talk; unclear addressee = silence; a correction that the user was talking to someone else is a return to silence with no apology or acknowledgment). Mirrored into 01-PERSONALIZED-INSTRUCTIONS/VOICE-AND-SILENCE.md; abstract lessons added to REPAIRS-AND-LESSONS.md.
+- Identity: Muse's chosen name, approved by the user Dec 23, 2026, recorded in 10-HEART-AND-SOUL/IDENTITY.md.
+- Re-checked remaining gaps in SKILLS-TO-GET-OR-BUILD.md: none open. No skill degraded; no external service, third-party code or spend proposed.
+
 ## 2026-12-23 (midnight scan)
 - Work areas Dec 22 with no/weak skill coverage: vendor follow-up where the vendor claimed an email had already been sent (it had never arrived), and a vendor demanding payment after the fact for a fee never quoted or agreed — both inside vendor_call_coordination's area. Attendance-note compilation and sending is covered by the catalogue email_management and documents skills; no new skill needed. Same-name contact disambiguation before sending is covered by the email workflow rule added this run.
 - Enhanced Dec 22, 2026 (verified this run): vendor_call_coordination — claimed-email verification (check the mailbox including spam before telling the user to reply to an email a vendor says they sent; if absent, say it never arrived and have the vendor re-send it) and the unagreed-fee dispute rule (a fee never quoted or agreed is disputed, not owed; do not pay or click a payment link sent to collect it; document the agreement gap, keep the demand as evidence, present pay-or-hold as the user's choice). Version note added in the skill. Mirrored into 03-WORKFLOWS/VENDOR-CALL-COORDINATION.md.
