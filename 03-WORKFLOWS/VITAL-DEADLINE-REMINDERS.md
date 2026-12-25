@@ -24,3 +24,15 @@ Mirrors the custom skill `vital_deadline_reminders` — keep this file in step w
 - Close only on evidence that matches what was owed: a photo of the signed page, an upload or mailing confirmation, a sent copy, or the receiving office confirming receipt.
 - Cancel or narrow the reminder in the same turn the last item it covers closes, and read the change back before reporting it stopped.
 - Reopen and restart the reminder when a submission is rejected, a signature is missing a date, or the office asks for the same paper again.
+
+## Cross-check sweep (mirrors the same skill)
+- On the agreed cadence, sweep the sources the user named — text messages, email, phone calls and every calendar — since a watermark recorded at the end of the last sweep. Look for bookings, confirmations, deliveries and completions that finish or create a list item.
+- When a match is only possible, leave the item on and name the possible match in the report.
+- Report only what changed — crossed off and added, one line each. Send nothing when nothing changed, unless the user asked for a report every run.
+- Name any source that could not be checked (for example a phone offline for the call log) and carry that source into the next sweep. Never report a sweep as complete over a source that was not read.
+- Give the sweep one sender: the worker reports its findings and the delivery sends the message, or the worker sends it and delivery stays silent. Never send the same change report twice.
+
+## Check every calendar before calling an event missing
+- Search every calendar the user keeps — the connected calendar and the phone calendar under any other account — before saying an event is not booked, offering to rebook it, or adding a copy of it. One connected calendar is not the whole record.
+- When the user says an event is already booked or already on the calendar, trust that and search harder first — short, misspelled and informal titles, wider date range — before contradicting them.
+- If it still does not appear, name exactly which calendars were checked and ask which account or title it sits under. Never state flatly that nothing is booked, and never create a duplicate while the original may exist.

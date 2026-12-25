@@ -10,4 +10,4 @@
 - Keep one running list of everything the user needs to do, grouped by kind (shopping, money, paperwork/signatures, one-tap items, open decisions, print batch).
 - Bring the full list to the user at least once or twice a day at the agreed times, short lines, no extra commentary, ending with an invitation to name what is done.
 - Before each delivery, add anything new the user mentioned and anything newly tracked or due within a week.
-- An item comes off the running list only when the user says it is done — never because a day passed or it looks resolved.
+- An item comes off the running list only when the user says it is done or a cross-check sweep finds clear evidence it is done — never because a day passed, a reminder went unanswered, or work was prepared. The sweep itself follows VITAL-DEADLINE-REMINDERS.md.

@@ -9,6 +9,9 @@ All four gaps from the Dec 15, 2026 scan were built and installed as custom skil
 | Speaker-booking pipeline | speaker_booking_pipeline |
 | Benefits/agency paperwork navigation | benefits_agency_paperwork |
 
+Ready-to-go proposals (waiting for the user's yes):
+- Push-gate job-body repair (Dec 25, 2026): write the attempt-ledger procedure, the fixed pending-set and ledger paths, and the required worker report fields into the bodies of the recurring publish jobs themselves, verified by reading each body back. A schedule-body edit is the user's call in chat, so it is logged here instead of applied by a scan.
+
 Rules for this list:
 - The midnight scan re-checks the catalogue first (muse.skill_search) — a gap closes the day a real skill appears.
 - Building a custom skill needs the workflow proven in real use, not invented from theory — then it is built automatically (pre-authorised, Dec 15, 2026), tested against the cases that exposed the gap, and moved to TO-USE.
